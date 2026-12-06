@@ -1,6 +1,6 @@
 import time
 import random
-from classes import Personnage, Ennemy, Consumable, Weapons, Sort
+from class import Personnage, Ennemy, Consumable, Weapons, Sort
 from tools import texte
 
 # sorts
